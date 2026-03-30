@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,;
+    color: whitesmoke;
+}
+ .container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+   gap: 29px;
+    justify-content: space-evenly;
+   background: #3a3939;
+   padding: 20px;
+   /* justify-content: center; */
+
+   
+}
+.card{
+    height: 380px;
+    width: 246px;
+    /* border: 2px solid ; */
+    transform: rotateY(20deg);
+    overflow: hidden;
+    background-color: #335140;
+    border-radius: 20px;
+    
+&:hover{
+    transform: rotateY(0deg);
+    transition: all 0.3s ease;
+    
+}
+
+
+}
+
+#card1{
+    background-color: #1d3929;
+    box-shadow: 5px 5px 20px #335140 ;
+}
+#card2{
+    background-color: #090941c7;
+    box-shadow: 5px 5px 20px #191970;
+}
+#card3{
+    background-color:  #392543;
+    box-shadow: 5px 5px 20px   #0a1633;
+}
+#card4{
+    background: linear-gradient(#0b1a2b, #1c2a44, #3a2a5a);
+    box-shadow: 5px 5px 20px #785ab4;
+}
+#card5{
+    background: radial-gradient(circle at 60% 40%, #5fa8a6, #2f6f73 40%, #0f2f35 70%, #0b1f24);
+  color: #e8f6ff;
+}
+#card6{
+    background: linear-gradient(#2E4642, #2A403E, #324944, #78613D);
+    box-shadow: 5PX 5PX 20PX #016851;
+
+}
+#card7{
+    background: linear-gradient(#0D0F12, #0D0F12, #4A2F1F,#4B3C26, #D38A42, #A8884D, #B8B88A);
+    box-shadow: 5PX 5PX 20PX #E19346;
+}
+#card8{
+    background: linear-gradient(#0B1320,#1A2A3D, #2E4A63, #6D9CBE, #6B4F3C, #CEA072, #4D5D74);
+    box-shadow: 5PX 5PX 20px #012865;
+}
+#card9{
+    background: linear-gradient(#060c1c, #0E1A33, #1A2B4A, #466693, #456591, #5776A0);
+    box-shadow: 5PX 5PX 20px #97B9EE;
+    
+}
+#card10{
+    background: linear-gradient(#071C17, #0F3A33, #1E6E5D, #49cfa2,#60b095, #3c454a);
+    box-shadow: 5px 5px 20px #08c49b;
+}
+#card11{
+    background: linear-gradient(#04124a, #0a2f5a, #134e6a, #1d9c72);
+    box-shadow: 5px 5px 20px  #34905d;
+}
+#card12{
+    background: linear-gradient(#0a1f5a, #143f7a, #1e8fa2, #321845, #390c27);
+    box-shadow: 5px 5px 20px #591788;
+}
+.img{
+    width: 246px;
+    height: 150px;
+    /* background-color: aqua; */
+
+}
+.img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    &:hover{
+        transform: scale(1.1);
+        transition: all  0.3s ease;
+    }
+}
+h1{
+    padding: 10px;
+    text-transform: capitalize;
+    
+}
+.para{
+    text-align: center;
+}
+.button{
+    padding: 0px 10px;
+}
+button{
+    /* color: #335140; */
+    border: none;
+    padding: 7px;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 5px 5px 20px ;
+    background-color: #b4dec6;
+    color: rgb(73, 11, 11);
+    border: 2px solid whitesmoke;
+}
